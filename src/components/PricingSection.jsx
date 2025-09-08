@@ -1,0 +1,91 @@
+import React, { useState } from "react";
+import { motion } from "framer-motion";
+import { fadeIn, textVariant } from "../ultils/motion";
+
+const PricingSection = () => {
+  const [productCount, setProductCount] = useState(1);
+
+  //count product price base on product count
+  const starterPrice = Math.round(4000 * (productCount / 50));
+  const businessPrice = Math.round(7500 * (productCount / 50));
+  return (
+    <motion.section
+      variants={fadeIn("up", 0.2)}
+      initial="hidden"
+      whileInView="show"
+      className="py-20 px-4"
+    >
+      <div className="max-w-6xl mx-auto ">
+        <motion.h2
+          variants={textVariant(0.3)}
+          className="text-3xl font-bold md:text-4xl text-center mb-16"
+        >
+          Pricing
+        </motion.h2>
+
+        <motion.div
+          variants={fadeIn("up", 0.4)}
+          className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
+        >
+          {/* Starter plan */}
+          <motion.div
+            variants={fadeIn("right", 0.5)}
+            className="bg-white p-8 rounded-lg shadow-lg"
+          >
+            <motion.h3 className="text-xl text-gray-600 mb-4">
+              Starter
+            </motion.h3>
+            <motion.p className="text-3xl fond-bold mb-6">
+              ${starterPrice} / mo
+            </motion.p>
+          </motion.div>
+          {/* Business plan */}
+          <motion.div
+            variants={fadeIn("right", 0.5)}
+            className="bg-white p-8 rounded-lg shadow-lg"
+          >
+            <motion.h3
+              variants={fadeIn("up", 0.6)}
+              className="text-xl text-gray-600 mb-4"
+            >
+              Business
+            </motion.h3>
+            <motion.p
+              variants={fadeIn("up", 0.7)}
+              className="text-3xl fond-bold mb-6"
+            >
+              ${businessPrice} / mo
+            </motion.p>
+          </motion.div>
+        </motion.div>
+        <motion.div  variants={fadeIn('up', 0.8)} className="max-w-md mx-auto">
+          <motion.p variants={fadeIn('up', 0.9)} className="text-center text-gray-600 mb-4">
+            {productCount} Products
+          </motion.p>
+          <motion.div variants={fadeIn("up", 1.0)} className="realative px-4">
+            <div className="flex items-center gap-2">
+              <span className="text-xs sm:text-sm text-gray-600">1</span>
+              <input
+                type="range"
+                className="flex-1 h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-indigo-500"
+                min="1"
+                max="50"
+                value={productCount}
+                onChange={(e) => setProductCount(parseInt(e.target.value))}
+              />
+              <span className="text-xs sm:text-sm text-gray-600">50</span>
+            </div>
+          </motion.div>
+          <div className="text-center mt-8">
+            <p className="text-xl text-gray-600 mb-4">Ready to get started</p>
+            <button className="bg-green-600 text-white px-4 py-3 rounded-lg hover:bg-green-700 transition-color cursor-pointer">
+              Get Started
+            </button>
+          </div>
+        </motion.div>
+      </div>
+    </motion.section>
+  );
+};
+
+export default PricingSection;
