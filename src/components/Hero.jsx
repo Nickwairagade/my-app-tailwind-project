@@ -23,7 +23,7 @@ const Hero = () => {
           className="text-4xl md:text-4xl lg:text-5xl font-bold leading-tight"
         >
           We boost the growth for{' '}
-          <span className="text-green-600 relative inline-block">
+          <span className="text-[#006dca] relative inline-block">
             Startup to Fortune 500
             <span className="absolute bottom-0 left-0 w-full h-0.5 bg-green-200/60"></span>
           </span>{' '}
@@ -52,7 +52,7 @@ const Hero = () => {
             placeholder="Email address"
             className="flex-1 px-6 py-4 border border-gray-200 rounded-xl focus:outline-none focus:border-green-600 focus:ring-2 focus:ring-blue-100 transition-all text-gray-600"
           />
-          <button className="bg-green-600 text-white px-8 py-4 rounded-xl hover:bg-green-700 cursor-pointer transition-all hover:shadow-lg hover:shadow-green-100 active:scale-95">
+          <button className="bg-[#006dca] text-white px-8 py-4 rounded-xl hover:bg-[#0a8afa] cursor-pointer transition-all hover:shadow-lg hover:shadow-green-100 active:scale-95">
             →
           </button>
         </motion.div>

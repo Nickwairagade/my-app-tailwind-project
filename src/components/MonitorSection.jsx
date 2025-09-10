@@ -11,6 +11,7 @@ const MonitorSection = () => {
       whileInView="show"
       viewport={{ once: true }}
       className="max-w-7xl mx-auto px-4 py-16 md:py-24"
+      id="textimonials"
     >
       <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-24 ">
         {/* Section left */}

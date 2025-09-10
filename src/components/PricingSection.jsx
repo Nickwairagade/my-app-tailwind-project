@@ -78,7 +78,7 @@ const PricingSection = () => {
           </motion.div>
           <div className="text-center mt-8">
             <p className="text-xl text-gray-600 mb-4">Ready to get started</p>
-            <button className="bg-green-600 text-white px-4 py-3 rounded-lg hover:bg-green-700 transition-color cursor-pointer">
+            <button className="bg-[#48c8fa] text-white px-4 py-3 rounded-lg hover:bg-[#006dca] transition-color cursor-pointer">
               Get Started
             </button>
           </div>

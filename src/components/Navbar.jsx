@@ -43,10 +43,10 @@ const Navbar = () => {
               <a
                 key={index}
                 href={link.href}
-                className={`text-sm font-medium relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-green-500 after:transition-all ${
+                className={`text-sm font-medium relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#006dca] after:transition-all ${
                   active === link.href
-                    ? "text-green-600 after:w-full"
-                    : "text-gray-600 hover:text-green-600"
+                    ? "text-[#006dca] after:w-full"
+                    : "text-gray-600 hover:text-[#006dca]"
                 }`}
                 onClick={() => setActive(link.href)}
               >
@@ -56,7 +56,7 @@ const Navbar = () => {
           </div>
 
           {/* Action Buttons */}
-          <button className="hidden md:block bg-green-500 text-white px-6 py-2.5 rounded-lg fond-mdium hover:bg-green-600 transition-colors duration-300 hover:shadow-lg hover:shadow-green-300/30">
+          <button className="hidden md:block bg-[#006dca] text-white px-6 py-2.5 rounded-lg fond-mdium hover:bg-[#0a8afa] transition-colors duration-300 hover:shadow-lg hover:shadow-green-300/30">
             <a href="#newsletter">Get In Touch</a>
           </button>
         </div>

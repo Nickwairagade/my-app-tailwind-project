@@ -5,18 +5,18 @@ import { fadeIn, textVariant } from "../ultils/motion";
 
 const NewsletterSection = () => {
   return (
-    <section className="section-container px-4 md:px-0">
+    <section className="section-container px-4 md:px-0" id="newsletter">
       <motion.div
         variants={fadeIn("up", 0.2)}
         initial="hidden"
         whileInView="show"
-        className="bg-green-800 rounded-2xl overflow-hidden"
+        className="bg-blue-600 rounded-2xl overflow-hidden"
       >
         <div className="relative md:px-16 px-6 py-16 md:py-24">
           {/* Section Header */}
           <motion.div
             variants={fadeIn("left", 0.4)}
-            className="absolute top-0 right-0 w-1/2 h-full bg-green-900 clip-path-slant hidden md:block"
+            className="absolute top-0 right-0 w-1/2 h-full bg-blue-500 clip-path-slant hidden md:block"
           ></motion.div>
           <div className="relative flex flex-col md:flex-row items-center justify-between gap-8 md:gap-0">
             {/* Left Content */}
@@ -53,7 +53,7 @@ const NewsletterSection = () => {
                 variants={fadeIn("left", 0.7)}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="w-full flex sm:w-auto cursor-pointer items-center gap-3 bg-green-500 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-xl sm:rounded-l-none sm:rounded-r-xl mt-4 sm:mt-0 flex items-center justify-center hover:bg-green-300 transition"
+                className="w-full flex sm:w-auto cursor-pointer items-center gap-3 bg-[#1648a8] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-xl sm:rounded-l-none sm:rounded-r-xl mt-4 sm:mt-0 flex items-center justify-center hover:bg-[#10347a] transition"
               >
                 <span>Discover</span>
                 <AiOutlineArrowRight className="w-5 h-5 ml-2" />

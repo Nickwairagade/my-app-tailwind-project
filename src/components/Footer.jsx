@@ -34,6 +34,7 @@ const Footer = () => {
       initial="hidden"
       whileInView="show"
       className="bg-gray-100"
+      id="footer"
     >
       <div className="container mx-auto py-16 px-4 sm:px-6 lg:px-8 text-gray-600">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">

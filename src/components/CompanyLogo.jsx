@@ -8,7 +8,7 @@ import "../App.css";
 const CompanyLogo = () => {
   const logos = [slack, amazon, woocommerce, sitepoint];
   return (
-    <div className="container w-full overflow-hidden mx-auto py-20 gap-8 flex sm:flex-row flex-col sm:items-center items-start">
+    <div  className="container w-full overflow-hidden mx-auto py-20 gap-8 flex sm:flex-row flex-col sm:items-center items-start">
       <div className="w-[300px] shrink-0 text-gray-600 border-l-4 border-green-500 bg-white py-2 px-6 z-10 sm:text-basesize text-xl font-semibold text-left">
         Product partner at
         <br />

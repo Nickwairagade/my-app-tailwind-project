@@ -60,14 +60,14 @@ const ServicesSection = () => {
           </motion.p>
           <motion.div variants={fadeIn("up", 0.6)} className="space-y-4">
             <motion.div className="flex items-center gap-4 mb-2">
-              <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center">
-                <div className="w-2.5 h-2.5 rounded-full bg-green-600"></div>
+              <div className="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center">
+                <div className="w-2.5 h-2.5 rounded-full bg-blue-600"></div>
               </div>
               <span className="text-gray-600 ">UI design content strategy</span>
             </motion.div>
             <div className="flex items-center gap-4 mb-2">
-              <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center">
-                <div className="w-2.5 h-2.5 rounded-full bg-green-600"></div>
+              <div className="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center">
+                <div className="w-2.5 h-2.5 rounded-full bg-blue-600"></div>
               </div>
               <span className="text-gray-600 ">Development bring</span>
             </div>
@@ -76,7 +76,7 @@ const ServicesSection = () => {
             variants={fadeIn("up", 0.9)}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="mt-8 bg-green-600 text-white py-3 px-8 cursor-pointed rounded-full hover:bg-green-700 trsnsition-color"
+            className="mt-8 bg-[#006dca] text-white py-3 px-8 cursor-pointed rounded-full hover:bg-[#48c8fa] trsnsition-color"
           >
             Get Started
           </motion.button>
@@ -95,7 +95,7 @@ const ServicesSection = () => {
             >
               <motion.div
                 variants={fadeIn("down", 0.4 * (index + 1))}
-                className="text-green-600 text-3xl mb-4"
+                className="text-blue-600 text-3xl mb-4"
               >
                 {service.icon}
               </motion.div>
@@ -114,7 +114,7 @@ const ServicesSection = () => {
               <motion.a
                 variants={fadeIn("up", 0.6 * (index + 1))}
                 href={service.link}
-                className="text-green-600 font-semibold mt-auto hover:underline"
+                className="text-blue-600 font-semibold mt-auto hover:underline"
               >
                 Learn More
               </motion.a>

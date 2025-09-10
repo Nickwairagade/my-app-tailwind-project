@@ -90,7 +90,7 @@ const FeaturesSection = () => {
           variants={fadeIn("up", 0.8)}
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="mt-12 bg-green-600 text-white px-8 py-4 rounded-full hover:bg-green-700 cursor-pointer transition-all hover:shadow-lg hover:shadow-green-300 relative"
+          className="mt-12 bg-[#006dca] text-white px-8 py-4 rounded-full hover:bg-[#0a8afa] cursor-pointer transition-all hover:shadow-lg hover:shadow-[#48c8fa] relative"
         >
           See All Features
           <div className="absolute -z-10 w-full h-full rounded-full bg-green-600/30 blur-xl top-0 left-0"></div>
